@@ -3,35 +3,332 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101a29">
-  <title>Veille — Tableau de bord stratégique</title>
+  <meta name="theme-color" content="#122520">
+  <meta name="description" content="Tableau de veille stratégique mensuelle de Face à la mer, entreprise de décoration artisanale au Cap d’Agde.">
+  <title>Face à la mer — Veille stratégique</title>
   <style>
-    :root{color-scheme:light;--ink:#172538;--muted:#758194;--line:#e6eaf0;--paper:#f5f7fa;--white:#fff;--blue:#2764d8;--green:#287c64;--amber:#a96719;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-synthesis:none}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink)}button,input,select{font:inherit}.shell{min-height:100vh;display:grid;grid-template-columns:230px minmax(0,1fr)}aside{background:#101a29;color:#dce4ef;padding:28px 18px;display:flex;flex-direction:column;gap:32px}.brand{display:flex;align-items:center;gap:11px;padding:0 10px}.brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#d8e6ff;color:#1d56ba;font-weight:900}.brand strong{font-size:15px;letter-spacing:.02em}.brand small{display:block;color:#9daabd;font-size:11px;margin-top:3px}.nav-label{margin:0 10px 10px;color:#8592a5;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.nav{display:grid;gap:4px}.nav button{display:flex;align-items:center;gap:11px;width:100%;padding:11px 12px;border:0;border-radius:9px;background:transparent;color:#bdc8d7;text-align:left;cursor:pointer}.nav button[aria-current=page],.nav button:hover{background:#202d40;color:#fff}.nav .icon{width:20px;text-align:center}.side-note{margin-top:auto;padding:14px;border:1px solid #2b3748;border-radius:12px;color:#aab5c3;font-size:12px;line-height:1.55}.side-note strong{display:block;margin-bottom:5px;color:#e4ebf5}.main{min-width:0;padding:32px clamp(18px,4vw,54px) 48px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:32px}.crumb{color:var(--muted);font-size:13px}.today{color:var(--muted);font-size:12px}.intro{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:24px}.kicker{margin:0 0 7px;color:var(--blue);font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}h1{margin:0;font-size:clamp(26px,4vw,36px);letter-spacing:-.045em}.intro p:last-child{margin:8px 0 0;color:var(--muted);font-size:14px}.button{min-height:40px;padding:0 15px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);font-weight:700;cursor:pointer}.button:hover{border-color:#b8c5d7;background:#fdfefe}.button.primary{border-color:var(--blue);background:var(--blue);color:#fff}.button.primary:hover{background:#1e54b9}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-bottom:22px}.metric,.panel,.signal{border:1px solid var(--line);border-radius:13px;background:var(--white)}.metric{padding:17px 18px}.metric-label{color:var(--muted);font-size:12px;font-weight:650}.metric-value{display:block;margin-top:10px;font-size:27px;font-weight:760;letter-spacing:-.04em}.metric-detail{display:block;margin-top:4px;color:var(--muted);font-size:11px}.layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(235px,.8fr);gap:16px;align-items:start}.panel{padding:19px}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}.panel h2{margin:0;font-size:15px;letter-spacing:-.015em}.small-muted{color:var(--muted);font-size:11px}.signals{display:grid;gap:10px}.signal{padding:15px;transition:border-color .15s,transform .15s}.signal:hover{border-color:#ccd6e3;transform:translateY(-1px)}.signal-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.tag{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:10px;font-weight:750;text-transform:uppercase;letter-spacing:.07em}.dot{width:7px;height:7px;border-radius:50%;background:#697c97}.tag.tech .dot{background:#5876d8}.tag.market .dot{background:#35a07b}.tag.risk .dot{background:#d49339}.signal time{color:#8a95a5;font-size:10px}.signal h3{margin:9px 0 5px;font-size:14px;line-height:1.4}.signal p{margin:0;color:#6b7788;font-size:12px;line-height:1.55}.signal-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:13px}.source{color:#687589;font-size:10px}.priority{padding:4px 8px;border-radius:99px;background:#f1f4f8;color:#5d6b7e;font-size:10px;font-weight:700}.priority.high{background:#fff3e1;color:#95601b}.filters{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 13px}.filter{padding:6px 10px;border:1px solid var(--line);border-radius:99px;background:#fff;color:#6e7a8b;font-size:11px;cursor:pointer}.filter[aria-pressed=true]{border-color:#c8d8fb;background:#edf3ff;color:#2459b5;font-weight:700}.side-stack{display:grid;gap:15px}.watch-list{display:grid;gap:0}.watch-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #edf0f4;font-size:12px}.watch-row:last-child{border-bottom:0}.watch-row span:last-child{color:var(--muted);font-size:10px}.watch-dot{display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;background:#4b9b7a}.watch-dot.amber{background:#d39a43}.empty{padding:28px 14px;text-align:center;color:var(--muted);font-size:13px}.empty[hidden]{display:none}.footer{margin-top:19px;color:#929bab;font-size:10px;line-height:1.55}.dialog{width:min(440px,calc(100% - 28px));padding:0;border:1px solid var(--line);border-radius:15px;box-shadow:0 24px 80px #17253835}.dialog::backdrop{background:#101a2980}.dialog-inner{padding:22px}.dialog-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.dialog h2{margin:0;font-size:18px}.close{border:0;background:transparent;color:var(--muted);font-size:23px;cursor:pointer}.field{display:grid;gap:6px;margin-bottom:13px}.field label{font-size:12px;font-weight:700}.field input,.field select{min-height:40px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}.dialog-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.toast{position:fixed;right:22px;bottom:22px;padding:12px 16px;border-radius:10px;background:#172538;color:#fff;font-size:13px;box-shadow:0 8px 30px #17253830;opacity:0;transform:translateY(8px);pointer-events:none;transition:.2s}.toast.show{opacity:1;transform:translateY(0)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #9ab8f5;outline-offset:2px}
-    @media(max-width:900px){.shell{grid-template-columns:190px minmax(0,1fr)}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:1fr}.side-stack{grid-template-columns:repeat(2,minmax(0,1fr))}}
-    @media(max-width:620px){.shell{display:block}aside{padding:15px 16px;gap:13px}.brand{padding:0 2px}.nav-label,.side-note{display:none}.nav{display:flex;overflow:auto}.nav button{width:auto;flex:none;padding:9px}.main{padding:24px 16px 38px}.topbar{margin-bottom:24px}.intro{align-items:flex-start;flex-direction:column}.intro .button{width:100%}.metrics{gap:9px}.metric{padding:14px}.metric-value{font-size:23px}.side-stack{grid-template-columns:1fr}.signal-top{align-items:flex-start}}
+    :root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#1c302c;background:#f4f6f3;font-synthesis:none;--ink:#1c302c;--muted:#75817b;--green:#245c4b;--green-dark:#122520;--mint:#e8f2ed;--line:#e2e8e2;--paper:#fff;--amber:#9a672b;--red:#a64c49;--shadow:0 12px 32px #1e37230a}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:var(--green)}.shell{min-height:100vh;display:grid;grid-template-columns:252px minmax(0,1fr)}
+    aside{position:sticky;top:0;height:100vh;overflow:auto;background:var(--green-dark);color:#e8f0ea;padding:24px 15px;display:flex;flex-direction:column;gap:26px}.brand{display:flex;align-items:center;gap:12px;padding:0 10px 18px;border-bottom:1px solid #ffffff1b}.brand-mark{display:grid;place-items:center;width:39px;height:39px;border-radius:12px;background:#d9e8d9;color:#214e3f;font-family:Georgia,serif;font-size:25px;font-weight:700}.brand strong{display:block;font-family:Georgia,serif;font-size:15px;letter-spacing:.04em}.brand small{display:block;margin-top:3px;color:#a8b8af;font-size:10px;letter-spacing:.11em;text-transform:uppercase}.nav-label{margin:0 10px 9px;color:#84988e;font-size:9px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}.nav{display:grid;gap:3px}.nav button{display:flex;align-items:center;gap:11px;width:100%;padding:10px;border:0;border-radius:8px;background:transparent;color:#c2d0c7;text-align:left;font-size:12px}.nav button:hover,.nav button[aria-current=page]{background:#ffffff18;color:#fff}.nav .icon{width:20px;text-align:center;font-size:15px}.side-foot{margin-top:auto;padding:12px;color:#a8b8af;font-size:10px;line-height:1.55}.side-foot b{display:block;color:#e3ebe5;font-size:11px}
+    main{min-width:0;padding:27px clamp(18px,4vw,48px) 48px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:27px;color:var(--muted);font-size:11px}.date-label{text-align:right}.page-head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin-bottom:22px}.eyebrow{margin:0 0 7px;color:var(--green);font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}h1{margin:0;color:#1a3028;font-family:Georgia,"Times New Roman",serif;font-size:clamp(27px,4vw,37px);font-weight:500;letter-spacing:-.03em}.lead{max-width:740px;margin:8px 0 0;color:var(--muted);font-size:13px;line-height:1.65}.actions{display:flex;flex-wrap:wrap;gap:8px}.btn{display:inline-flex;justify-content:center;align-items:center;gap:7px;min-height:38px;padding:0 13px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font-size:11px;font-weight:700;text-decoration:none}.btn:hover{border-color:#b6c7bb;background:#fbfdfb}.btn.primary{border-color:var(--green);background:var(--green);color:white}.btn.primary:hover{background:#1b493b}.btn.small{min-height:30px;padding:0 9px;font-size:10px}.btn.danger{color:var(--red)}.icon-btn{border:0;background:transparent;color:#6b7770;font-size:17px}
+    .grid{display:grid;gap:13px}.metrics{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:15px}.metric,.panel,.card{border:1px solid var(--line);border-radius:12px;background:var(--paper);box-shadow:var(--shadow)}.metric{padding:15px}.metric-label{color:var(--muted);font-size:10px;font-weight:650}.metric-value{display:block;margin-top:9px;color:var(--ink);font-size:25px;font-weight:750;letter-spacing:-.04em}.metric-note{display:block;margin-top:4px;color:#8b958f;font-size:9px}.panel{padding:17px}.panel h2,.panel h3{margin:0;font-size:13px}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:13px}.muted{color:var(--muted)}.tiny{font-size:10px}.dashboard-grid{grid-template-columns:minmax(0,1.35fr) minmax(250px,.8fr);align-items:start}.stack{display:grid;gap:13px}.alert{padding:13px 15px;border:1px solid #e8dfc9;border-radius:10px;background:#fbf7ec;color:#6d5632;font-size:11px;line-height:1.6}.alert strong{display:block;margin-bottom:3px;color:#604620}.profile-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;padding:15px;border-radius:11px;background:var(--green-dark);color:#eaf1e9}.profile-strip span{display:block;color:#b5c8bb;font-size:9px}.profile-strip b{display:block;margin-top:5px;font-size:11px;font-weight:650}
+    .bar-list{display:grid;gap:10px}.bar-row{display:grid;grid-template-columns:100px 1fr 24px;align-items:center;gap:9px;color:#65736b;font-size:10px}.bar-track{height:7px;border-radius:10px;background:#edf1ed;overflow:hidden}.bar-fill{height:100%;border-radius:inherit;background:#5e9477}.bar-value{text-align:right;font-weight:750}.entry-list{display:grid;gap:8px}.entry{padding:13px;border:1px solid var(--line);border-radius:9px;background:#fff}.entry-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.tag{display:inline-flex;align-items:center;gap:5px;padding:4px 7px;border-radius:20px;background:#edf2ee;color:#52675a;font-size:9px;font-weight:750}.tag.warning{background:#fbf0e2;color:#8b6329}.tag.danger{background:#f8e9e7;color:#9b514b}.tag.verified{background:#e8f4ec;color:#34714f}.entry h3{margin:8px 0 5px;font-size:12px;line-height:1.45}.entry p{margin:0;color:#6c7972;font-size:10px;line-height:1.6;overflow-wrap:anywhere}.entry-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;color:#89938d;font-size:9px}.source-link{overflow-wrap:anywhere}.empty{padding:27px 14px;border:1px dashed #d7dfd8;border-radius:10px;color:#77827c;text-align:center;font-size:11px;line-height:1.7}.empty[hidden]{display:none}
+    .toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:13px}.search{width:min(310px,100%);height:36px;padding:0 11px;border:1px solid var(--line);border-radius:8px;background:#fff;font-size:11px}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:10px;background:white}table{width:100%;border-collapse:collapse;font-size:10px}th,td{padding:11px 12px;border-bottom:1px solid #edf0ed;text-align:left;vertical-align:top}th{background:#f8faf8;color:#738078;font-size:9px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}td{color:#4d5b52}tr:last-child td{border-bottom:0}.source-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.ref-card{padding:14px;border:1px solid var(--line);border-radius:9px;background:white}.ref-card strong{display:block;font-size:11px}.ref-card p{color:var(--muted);font-size:10px;line-height:1.55}.checklist{display:grid;gap:0}.check{display:grid;grid-template-columns:26px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid #edf0ed}.check:last-child{border-bottom:0}.check-num{display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:#e8f2ed;color:var(--green);font-size:10px;font-weight:800}.check b{font-size:11px}.check p{margin:4px 0 0;color:var(--muted);font-size:10px;line-height:1.55}.company-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.fact{padding:13px;border-bottom:1px solid #edf0ed}.fact span{display:block;color:var(--muted);font-size:9px}.fact b{display:block;margin-top:5px;font-size:11px}.pill-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.pill{padding:5px 8px;border:1px solid var(--line);border-radius:30px;color:#58665d;font-size:9px}
+    dialog{width:min(540px,calc(100% - 24px));max-height:90vh;padding:0;border:1px solid var(--line);border-radius:14px;box-shadow:0 25px 90px #15251c40}dialog::backdrop{background:#10231b88}.form{padding:20px}.form-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.form h2{margin:0;font-family:Georgia,serif;font-size:21px;font-weight:500}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.field{display:grid;gap:5px}.field.full{grid-column:1/-1}.field label{font-size:10px;font-weight:750}.field input,.field select,.field textarea{width:100%;min-height:36px;padding:8px 9px;border:1px solid #dfe6df;border-radius:7px;background:#fff;font-size:11px}.field textarea{min-height:75px;resize:vertical}.field .help{color:#87928b;font-size:9px;line-height:1.4}.form-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}.toast{position:fixed;right:18px;bottom:18px;z-index:5;max-width:calc(100% - 36px);padding:11px 14px;border-radius:8px;background:#1a3028;color:#fff;font-size:11px;opacity:0;transform:translateY(7px);pointer-events:none;transition:.18s}.toast.show{opacity:1;transform:translateY(0)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #a7cbb2;outline-offset:2px}
+    @media(max-width:980px){.shell{grid-template-columns:215px minmax(0,1fr)}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.dashboard-grid{grid-template-columns:1fr}.profile-strip{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:680px){.shell{display:block}aside{position:relative;width:100%;height:auto;padding:14px;gap:13px}.brand{padding:0 2px 12px}.nav-label,.side-foot{display:none}.nav{display:flex;overflow:auto;padding-bottom:2px}.nav button{width:auto;flex:none;padding:8px 9px;font-size:10px}.main{padding:21px 14px 36px}.topbar{margin-bottom:20px}.page-head{align-items:flex-start;flex-direction:column}.page-head>.actions{width:100%}.page-head>.actions .btn{flex:1}.metrics{gap:8px}.metric{padding:12px}.metric-value{font-size:22px}.profile-strip{grid-template-columns:1fr}.source-cards,.company-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.bar-row{grid-template-columns:85px 1fr 20px}th,td{padding:9px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
   </style>
 </head>
 <body>
   <div class="shell">
     <aside aria-label="Navigation principale">
-      <div class="brand"><span class="brand-mark" aria-hidden="true">V</span><div><strong>VEILLE</strong><small>Tableau stratégique</small></div></div>
-      <div><p class="nav-label">Espace de travail</p><nav class="nav"><button type="button" aria-current="page"><span class="icon" aria-hidden="true">◫</span>Vue d’ensemble</button><button type="button" data-filter="market"><span class="icon" aria-hidden="true">◎</span>Marché</button><button type="button" data-filter="tech"><span class="icon" aria-hidden="true">⌘</span>Technologie</button><button type="button" data-filter="risk"><span class="icon" aria-hidden="true">△</span>Risques</button></nav></div>
-      <div class="side-note"><strong>Votre radar stratégique</strong>Un espace de travail pour collecter, trier et partager les signaux qui comptent.</div>
+      <div class="brand"><span class="brand-mark" aria-hidden="true">F</span><div><strong>FACE À LA MER</strong><small>Veille stratégique</small></div></div>
+      <div><p class="nav-label">Espace de veille</p><nav class="nav" id="nav">
+        <button type="button" data-page="dashboard" aria-current="page"><span class="icon">◫</span>Tableau de bord</button>
+        <button type="button" data-page="company"><span class="icon">⌂</span>Présentation de l'entreprise</button>
+        <button type="button" data-page="competitors"><span class="icon">◎</span>Veille concurrentielle</button>
+        <button type="button" data-page="market"><span class="icon">↗</span>Veille commerciale</button>
+        <button type="button" data-page="pricing"><span class="icon">€</span>Veille tarifaire</button>
+        <button type="button" data-page="technology"><span class="icon">⌘</span>Veille technologique</button>
+        <button type="button" data-page="legal"><span class="icon">§</span>Veille juridique et réglementaire</button>
+        <button type="button" data-page="sources"><span class="icon">✓</span>Vérification des sources</button>
+        <button type="button" data-page="plan"><span class="icon">▦</span>Plan de veille</button>
+        <button type="button" data-page="synthesis"><span class="icon">✦</span>Synthèse et recommandations</button>
+        <button type="button" data-page="history"><span class="icon">◷</span>Historique mensuel</button>
+      </nav></div>
+      <div class="side-foot"><b>Suivi mensuel</b>Les tableaux de bord se calculent à partir des informations que vous collectez et enregistrez avec leurs sources.</div>
     </aside>
-    <main class="main">
-      <div class="topbar"><span class="crumb">Espace de veille&nbsp; / &nbsp;Vue d’ensemble</span><span class="today" id="today"></span></div>
-      <section class="intro"><div><p class="kicker">Tableau de bord</p><h1>Veille stratégique</h1><p>Repérez les tendances. Transformez les signaux en décisions.</p></div><button class="button primary" id="add-open" type="button">＋ Ajouter un signal</button></section>
-      <section class="metrics" aria-label="Indicateurs de veille"><article class="metric"><span class="metric-label">Signaux suivis</span><strong class="metric-value" id="total-count">3</strong><span class="metric-detail">dans votre tableau</span></article><article class="metric"><span class="metric-label">À surveiller</span><strong class="metric-value" id="priority-count">1</strong><span class="metric-detail">priorité élevée</span></article><article class="metric"><span class="metric-label">Catégories</span><strong class="metric-value" id="category-count">3</strong><span class="metric-detail">domaines de veille</span></article><article class="metric"><span class="metric-label">En favoris</span><strong class="metric-value" id="saved-count">0</strong><span class="metric-detail">signaux enregistrés</span></article></section>
-      <div class="layout">
-        <section class="panel"><div class="panel-head"><h2>Signaux récents</h2><span class="small-muted" id="result-count">3 éléments</span></div><div class="filters" aria-label="Filtrer les signaux"><button class="filter" data-filter="all" aria-pressed="true" type="button">Tout</button><button class="filter" data-filter="market" aria-pressed="false" type="button">Marché</button><button class="filter" data-filter="tech" aria-pressed="false" type="button">Technologie</button><button class="filter" data-filter="risk" aria-pressed="false" type="button">Risques</button><button class="filter" data-filter="saved" aria-pressed="false" type="button">Favoris</button></div><div class="signals" id="signals"></div><p class="empty" id="empty" hidden>Aucun signal dans cette sélection.</p></section>
-        <div class="side-stack"><section class="panel"><div class="panel-head"><h2>Thèmes de veille</h2><span class="small-muted">Actifs</span></div><div class="watch-list"><div class="watch-row"><span><i class="watch-dot" aria-hidden="true"></i>Marché & concurrence</span><span>Continu</span></div><div class="watch-row"><span><i class="watch-dot" aria-hidden="true"></i>Technologies émergentes</span><span>Continu</span></div><div class="watch-row"><span><i class="watch-dot amber" aria-hidden="true"></i>Risques & réglementation</span><span>Hebdo</span></div></div></section><section class="panel"><div class="panel-head"><h2>Conseil de veille</h2></div><p class="small-muted" style="font-size:12px;line-height:1.65;margin:0">Précisez la source et la date pour chaque signal. Une observation bien documentée est plus facile à vérifier et à partager.</p><p class="footer">Les exemples affichés sont des données de démonstration, à remplacer par vos propres sources. Cette page ne collecte ni ne vérifie automatiquement l’actualité.</p></section></div>
-      </div>
+    <main>
+      <div class="topbar"><span id="breadcrumb">Espace de veille&nbsp; / &nbsp;Tableau de bord</span><span class="date-label" id="today"></span></div>
+      <div id="view"></div>
     </main>
   </div>
-  <dialog class="dialog" id="signal-dialog" aria-labelledby="dialog-title"><form class="dialog-inner" id="signal-form"><div class="dialog-head"><h2 id="dialog-title">Ajouter un signal</h2><button class="close" id="add-close" type="button" aria-label="Fermer">×</button></div><div class="field"><label for="signal-title">Titre</label><input id="signal-title" name="title" maxlength="100" required placeholder="Ex. Nouvelle tendance observée"></div><div class="field"><label for="signal-summary">Résumé</label><input id="signal-summary" name="summary" maxlength="220" required placeholder="En quelques mots, que faut-il retenir ?"></div><div class="field"><label for="signal-source">Source</label><input id="signal-source" name="source" maxlength="80" required placeholder="Nom du média, étude ou lien"></div><div class="field"><label for="signal-category">Catégorie</label><select id="signal-category" name="category"><option value="market">Marché</option><option value="tech">Technologie</option><option value="risk">Risques</option></select></div><div class="field"><label for="signal-priority">Priorité</label><select id="signal-priority" name="priority"><option value="normal">Normale</option><option value="high">Élevée</option></select></div><div class="dialog-actions"><button class="button" id="add-cancel" type="button">Annuler</button><button class="button primary" type="submit">Ajouter le signal</button></div></form></dialog>
+  <dialog id="entry-dialog" aria-labelledby="dialog-title">
+    <form class="form" id="entry-form">
+      <div class="form-head"><h2 id="dialog-title">Ajouter une observation</h2><button class="icon-btn" type="button" id="close-dialog" aria-label="Fermer">×</button></div>
+      <div class="form-grid">
+        <div class="field full"><label for="entry-title">Titre de l'observation *</label><input id="entry-title" name="title" maxlength="140" required placeholder="Fait observé, article ou concurrent"></div>
+        <div class="field"><label for="entry-category">Rubrique *</label><select id="entry-category" name="category" required><option value="competitor">Concurrent</option><option value="market">Marché / commercial</option><option value="pricing">Prix</option><option value="technology">Technologie</option><option value="legal">Juridique / réglementation</option><option value="opportunity">Opportunité</option><option value="threat">Menace</option><option value="recommendation">Recommandation</option></select></div>
+        <div class="field"><label for="entry-date">Date de collecte *</label><input id="entry-date" name="date" type="date" required></div>
+        <div class="field full"><label for="entry-url">Lien direct vers la source *</label><input id="entry-url" name="url" type="url" maxlength="500" required placeholder="https://..."><span class="help">Utilisez une page précise, pas seulement la page d'accueil, pour faciliter la vérification.</span></div>
+        <div class="field"><label for="entry-publisher">Éditeur / source *</label><input id="entry-publisher" name="publisher" maxlength="100" required placeholder="Organisme, média, marque"></div>
+        <div class="field"><label for="entry-reliability">Fiabilité estimée *</label><select id="entry-reliability" name="reliability"><option value="5">5 — source officielle / primaire</option><option value="4">4 — source reconnue et recoupée</option><option value="3">3 — source crédible, à recouper</option><option value="2">2 — fiabilité limitée</option><option value="1">1 — à vérifier</option></select></div>
+        <div class="field full"><label for="entry-summary">Résumé factuel et intérêt pour Face à la mer *</label><textarea id="entry-summary" name="summary" maxlength="1200" required placeholder="Séparez les faits de votre interprétation. Indiquez ce qui reste à confirmer."></textarea></div>
+        <div class="field"><label for="entry-price">Prix relevé (facultatif)</label><input id="entry-price" name="price" maxlength="50" placeholder="Ex. 89,00 €"></div>
+        <div class="field"><label for="entry-place">Lieu / marché (facultatif)</label><input id="entry-place" name="place" maxlength="100" placeholder="Ex. France, boutique en ligne"></div>
+      </div>
+      <div class="form-actions"><button class="btn" id="cancel-dialog" type="button">Annuler</button><button class="btn primary" type="submit">Enregistrer l'observation</button></div>
+    </form>
+  </dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script>
-    (()=>{'use strict';const STORAGE_KEY='veille-signaux-v1';const categories={market:'Marché',tech:'Technologie',risk:'Risques'};const demos=[{id:'demo-market',category:'market',priority:'high',title:'Observer l’évolution des attentes clients',summary:'Ajoutez ici une observation sourcée sur les évolutions de votre marché et ses effets possibles.',source:'Exemple à remplacer',date:'À compléter'},{id:'demo-tech',category:'tech',priority:'normal',title:'Suivre les nouvelles technologies du secteur',summary:'Notez les innovations repérées, leur maturité et les usages qu’elles pourraient rendre possibles.',source:'Exemple à remplacer',date:'À compléter'},{id:'demo-risk',category:'risk',priority:'normal',title:'Mettre à jour la cartographie des risques',summary:'Consignez les changements réglementaires, opérationnels ou concurrentiels à vérifier.',source:'Exemple à remplacer',date:'À compléter'}];let signals=loadSignals();let activeFilter='all';const $=s=>document.querySelector(s);const safeText=(value)=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));function loadSignals(){try{const saved=localStorage.getItem(STORAGE_KEY);if(saved===null)return demos;const parsed=JSON.parse(saved);if(!Array.isArray(parsed)||!parsed.every(item=>item&&typeof item.id==='string'&&typeof item.title==='string'&&typeof item.summary==='string'&&typeof item.source==='string'&&categories[item.category]&&['normal','high'].includes(item.priority)))throw new Error('Données de veille invalides');return parsed}catch(error){console.error('Impossible de charger les signaux enregistrés.',error);return demos}}function persist(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(signals))}catch(error){console.error('Impossible d’enregistrer les signaux.',error);notify('Enregistrement local indisponible sur ce navigateur.')}}function notify(text){const toast=$('#toast');toast.textContent=text;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2400)}function render(){const shown=signals.filter(item=>activeFilter==='all'||(activeFilter==='saved'?item.saved: item.category===activeFilter));$('#signals').innerHTML=shown.map(item=>`<article class="signal"><div class="signal-top"><span class="tag ${item.category}"><i class="dot" aria-hidden="true"></i>${categories[item.category]}</span><time>${safeText(item.date)}</time></div><h3>${safeText(item.title)}</h3><p>${safeText(item.summary)}</p><div class="signal-foot"><span class="source">Source : ${safeText(item.source)}</span><span style="display:flex;align-items:center;gap:8px"><span class="priority ${item.priority==='high'?'high':''}">${item.priority==='high'?'Priorité haute':'À suivre'}</span><button class="filter" type="button" data-save="${safeText(item.id)}" aria-pressed="${Boolean(item.saved)}" aria-label="${item.saved?'Retirer des':'Ajouter aux'} favoris">${item.saved?'★':'☆'}</button></span></div></article>`).join('');$('#empty').hidden=shown.length>0;$('#result-count').textContent=`${shown.length} élément${shown.length===1?'':'s'}`;$('#total-count').textContent=signals.length;$('#priority-count').textContent=signals.filter(item=>item.priority==='high').length;$('#category-count').textContent=new Set(signals.map(item=>item.category)).size;$('#saved-count').textContent=signals.filter(item=>item.saved).length;document.querySelectorAll('.filter[data-filter]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.filter===activeFilter)))}document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{activeFilter=button.dataset.filter;render()}));$('#signals').addEventListener('click',event=>{const button=event.target.closest('[data-save]');if(!button)return;const item=signals.find(signal=>signal.id===button.dataset.save);if(item){item.saved=!item.saved;persist();render()}});$('#add-open').addEventListener('click',()=>$('#signal-dialog').showModal());function closeDialog(){$('#signal-dialog').close();$('#signal-form').reset()}$('#add-close').addEventListener('click',closeDialog);$('#add-cancel').addEventListener('click',closeDialog);$('#signal-dialog').addEventListener('click',event=>{if(event.target===$('#signal-dialog'))closeDialog()});$('#signal-form').addEventListener('submit',event=>{event.preventDefault();const form=new FormData(event.currentTarget);signals.unshift({id:crypto.randomUUID?crypto.randomUUID():`${Date.now()}-${Math.random()}`,category:String(form.get('category')),priority:String(form.get('priority')),title:String(form.get('title')).trim(),summary:String(form.get('summary')).trim(),source:String(form.get('source')).trim(),date:new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'short',year:'numeric'}).format(new Date())});persist();activeFilter='all';render();closeDialog();notify('Signal ajouté à votre veille.')});$('#today').textContent=new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date());render()})();
+    (() => {
+      "use strict";
+      const STORAGE_KEY = "face-a-la-mer-veille-v1";
+      const CATEGORIES = {
+        competitor: "Concurrent", market: "Marché", pricing: "Prix", technology: "Technologie",
+        legal: "Juridique", opportunity: "Opportunité", threat: "Menace", recommendation: "Recommandation"
+      };
+      const PAGE_INFO = {
+        dashboard: ["Tableau de bord", "Une vue mensuelle des signaux réellement collectés et documentés."],
+        company: ["Présentation de l'entreprise", "Repères transmis dans le brief, à confirmer avec l'entreprise avant diffusion externe."],
+        competitors: ["Veille concurrentielle", "Comparez les acteurs à partir de pages produits, tarifs et canaux datés et vérifiables."],
+        market: ["Veille commerciale", "Suivez les tendances de décoration, les usages clients et les opportunités de distribution."],
+        pricing: ["Veille tarifaire", "Comparez des prix observés à produit, date, livraison et conditions équivalents."],
+        technology: ["Veille technologique", "Repérez les outils e-commerce, marketplace, logistique et d'aide à la décision."],
+        legal: ["Veille juridique et réglementaire", "Surveillez les textes applicables selon les produits, pays, rôles et canaux de vente."],
+        sources: ["Vérification des sources", "Notez la fiabilité, ouvrez le document d'origine et confirmez les faits avant de les exploiter."],
+        plan: ["Plan de veille", "Un cycle mensuel reproductible, adapté aux missions e-commerce de Face à la mer."],
+        synthesis: ["Synthèse et recommandations", "Transformez les observations sourcées en décisions proportionnées aux éléments disponibles."],
+        history: ["Historique mensuel", "Retrouvez les observations par période et exportez un relevé de travail."]
+      };
+      let state = loadState();
+      let currentPage = "dashboard";
+      let query = "";
+      const view = document.querySelector("#view");
+      const $ = (selector) => document.querySelector(selector);
+      const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      })[char]);
+      const dateISO = () => new Date().toISOString().slice(0, 10);
+      const formatDate = (value) => {
+        if (!value) return "Date non précisée";
+        const date = new Date(`${value}T12:00:00`);
+        return Number.isNaN(date.getTime()) ? esc(value) : new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short", year: "numeric" }).format(date);
+      };
+      const entriesFor = (category) => state.entries.filter((entry) => entry.category === category);
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return { entries: [] };
+          const parsed = JSON.parse(raw);
+          if (!parsed || !Array.isArray(parsed.entries)) throw new Error("Format de données incorrect.");
+          return { entries: parsed.entries.filter((entry) => entry && typeof entry.id === "string" && CATEGORIES[entry.category] && typeof entry.title === "string" && typeof entry.url === "string") };
+        } catch (error) {
+          console.error("Impossible de lire les données locales de veille.", error);
+          return { entries: [] };
+        }
+      }
+      function saveState() {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+        catch (error) { console.error("Impossible d'enregistrer les observations.", error); toast("Enregistrement local impossible. Vérifiez l'espace disponible du navigateur."); }
+      }
+      function toast(message) {
+        const element = $("#toast");
+        element.textContent = message;
+        element.classList.add("show");
+        window.setTimeout(() => element.classList.remove("show"), 2800);
+      }
+      function openUrl(url) {
+        try {
+          const parsed = new URL(url);
+          return ["https:", "http:"].includes(parsed.protocol) ? parsed.href : "#";
+        } catch { return "#"; }
+      }
+      function pageHead(title, description, actions = true) {
+        return `<header class="page-head"><div><p class="eyebrow">Face à la mer · veille mensuelle</p><h1>${esc(title)}</h1><p class="lead">${esc(description)}</p></div>${actions ? `<div class="actions"><button class="btn" type="button" data-export>⇩ Exporter CSV</button><button class="btn primary" type="button" data-add>＋ Ajouter une observation</button></div>` : ""}</header>`;
+      }
+      function metric(label, value, note) {
+        return `<article class="metric"><span class="metric-label">${esc(label)}</span><strong class="metric-value">${esc(value)}</strong><span class="metric-note">${esc(note)}</span></article>`;
+      }
+      function empty(text) { return `<div class="empty">${esc(text)}</div>`; }
+      function entryCard(entry) {
+        const categoryClass = ["threat", "legal"].includes(entry.category) ? "danger" : ["opportunity", "pricing"].includes(entry.category) ? "warning" : "";
+        const verified = entry.verified === true;
+        return `<article class="entry"><div class="entry-top"><span class="tag ${categoryClass}">${esc(CATEGORIES[entry.category])}</span><span class="tag ${verified ? "verified" : ""}">${verified ? "Source vérifiée" : "À vérifier"} · ${Number(entry.reliability) || 0}/5</span></div><h3>${esc(entry.title)}</h3><p>${esc(entry.summary)}</p><div class="entry-foot"><span>${esc(entry.publisher)} · ${formatDate(entry.date)}${entry.price ? ` · ${esc(entry.price)}` : ""}${entry.place ? ` · ${esc(entry.place)}` : ""}</span><a class="source-link" href="${esc(openUrl(entry.url))}" target="_blank" rel="noopener noreferrer">Ouvrir la source ↗</a></div></article>`;
+      }
+      function barChart() {
+        const categories = ["competitor", "market", "pricing", "technology", "legal"];
+        const max = Math.max(1, ...categories.map((category) => entriesFor(category).length));
+        return `<div class="bar-list">${categories.map((category) => {
+          const count = entriesFor(category).length;
+          return `<div class="bar-row"><span>${esc(CATEGORIES[category])}</span><div class="bar-track" aria-label="${esc(CATEGORIES[category])} : ${count} observation(s)"><div class="bar-fill" style="width:${count ? Math.max(5, count / max * 100) : 0}%"></div></div><b class="bar-value">${count}</b></div>`;
+        }).join("")}</div>`;
+      }
+      function dashboard() {
+        const verified = state.entries.filter((entry) => entry.verified);
+        const avg = verified.length ? (verified.reduce((total, entry) => total + Number(entry.reliability || 0), 0) / verified.length).toFixed(1) : "—";
+        const recent = [...state.entries].sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 5);
+        const latest = state.entries.reduce((max, entry) => entry.date > max ? entry.date : max, "");
+        return `${pageHead(...PAGE_INFO.dashboard)}<div class="alert"><strong>Transparence des données</strong>Les indicateurs restent à zéro tant qu'aucune observation n'est enregistrée. Aucun prix, concurrent ni article n'est prérempli : seules vos données sourcées alimentent ce tableau.</div><section class="grid metrics" style="margin-top:13px">${metric("Concurrents documentés", entriesFor("competitor").length, "avec une observation sourcée")}${metric("Articles / signaux collectés", state.entries.length, "toutes rubriques confondues")}${metric("Sources vérifiées", verified.length, "marquées vérifiées après contrôle")}${metric("Fiabilité moyenne", avg === "—" ? avg : `${avg}/5`, "sur les sources vérifiées seulement")}</section><div class="grid dashboard-grid"><div class="stack"><section class="panel"><div class="panel-head"><h2>Dernières actualités et observations</h2><span class="tiny muted">${latest ? `Dernière collecte : ${formatDate(latest)}` : "Aucune collecte"}</span></div>${recent.length ? `<div class="entry-list">${recent.map(entryCard).join("")}</div>` : empty("Aucune actualité collectée. Ajoutez une observation avec son lien source pour commencer.")}</section><section class="panel"><div class="panel-head"><h2>Couverture de la veille</h2><span class="tiny muted">Nombre d'observations enregistrées</span></div>${barChart()}</section></div><div class="stack"><section class="panel"><div class="panel-head"><h2>Profil de l'entreprise</h2><button class="btn small" data-page-link="company">Voir le profil</button></div><div class="profile-strip"><div><span>Activité</span><b>Décoration artisanale</b></div><div><span>Origine de fabrication</span><b>Artisans au Maroc</b></div><div><span>Implantation</span><b>Cap d'Agde</b></div></div><p class="tiny muted">Informations issues du brief, à confirmer avec l'entreprise.</p></section><section class="panel"><div class="panel-head"><h2>Opportunités & menaces</h2><span class="tiny muted">Depuis vos observations</span></div><div class="bar-list"><div class="bar-row"><span>Opportunités</span><div class="bar-track"><div class="bar-fill" style="width:${state.entries.some(e => e.category === "opportunity") ? "100%" : "0%"}"></div></div><b class="bar-value">${entriesFor("opportunity").length}</b></div><div class="bar-row"><span>Menaces</span><div class="bar-track"><div class="bar-fill" style="width:${state.entries.some(e => e.category === "threat") ? "100%" : "0%"};background:#bc7163"></div></div><b class="bar-value">${entriesFor("threat").length}</b></div></div></section><section class="panel"><div class="panel-head"><h2>Recommandations prioritaires</h2><span class="tiny muted">${entriesFor("recommendation").length}</span></div>${entriesFor("recommendation").length ? `<div class="entry-list">${entriesFor("recommendation").slice(0, 3).map(entryCard).join("")}</div>` : empty("Les recommandations apparaîtront ici lorsqu'elles seront documentées.")}</section></div></div>`;
+      }
+      function companyPage() {
+        const products = ["Luminaires et suspensions", "Fauteuils et chaises", "Tableaux", "Miroirs", "Coussins", "Tabourets", "Sacs et accessoires"];
+        return `${pageHead(...PAGE_INFO.company, false)}<div class="alert"><strong>Informations fournies par le brief</strong>Cette présentation est reprise de votre description et n'a pas été vérifiée indépendamment. Confirmez les canaux et les caractéristiques avant publication.</div><div class="grid company-grid" style="margin-top:13px"><section class="panel"><div class="panel-head"><h2>Identité et modèle d'approvisionnement</h2></div><div class="fact"><span>Entreprise</span><b>Face à la mer</b></div><div class="fact"><span>Localisation indiquée</span><b>Cap d'Agde, France · adresse précise à confirmer</b></div><div class="fact"><span>Offre</span><b>Décoration artisanale faite main au Maroc</b></div><div class="fact"><span>Approvisionnement</span><b>Relation directe avec les artisans, selon le brief</b></div><div class="fact"><span>Différenciation à documenter</span><b>Authenticité, savoir-faire et maîtrise des coûts d'achat — preuves à collecter</b></div></section><section class="panel"><div class="panel-head"><h2>Assortiment et distribution</h2></div><p class="tiny muted">Produits mentionnés dans le brief</p><div class="pill-list">${products.map(product => `<span class="pill">${esc(product)}</span>`).join("")}</div><div class="fact" style="margin-top:13px"><span>Canaux indiqués</span><b>Boutique physique et site e-commerce</b></div><div class="fact"><span>Marketplaces à confirmer</span><b>Amazon, eBay et Cdiscount (usage effectif non confirmé)</b></div><p class="tiny muted">Vérifiez les comptes vendeurs actifs, catégories, commissions et modalités de livraison avant toute comparaison.</p></section><section class="panel"><div class="panel-head"><h2>Missions e-commerce (brief)</h2></div><div class="checklist"><div class="check"><span class="check-num">1</span><div><b>Catalogue</b><p>Créer, enrichir et publier les fiches produits et annonces.</p></div></div><div class="check"><span class="check-num">2</span><div><b>Disponibilité</b><p>Suivre les stocks et coordonner les mises à jour des annonces.</p></div></div><div class="check"><span class="check-num">3</span><div><b>Commandes</b><p>Préparer et expédier les commandes selon les procédures de l'entreprise.</p></div></div></div></section><section class="panel"><div class="panel-head"><h2>Questions à confirmer avec la gérante</h2></div><div class="checklist"><div class="check"><span class="check-num">?</span><div><b>Canaux réellement actifs</b><p>URL boutique et site officiel ; marketplaces, pays de vente et comptes vendeurs utilisés.</p></div></div><div class="check"><span class="check-num">?</span><div><b>Repères économiques</b><p>Prix d'achat, coûts d'import/livraison, taux de marge cible, gamme et saisonnalité.</p></div></div><div class="check"><span class="check-num">?</span><div><b>Priorités de veille</b><p>Catégories de produits, concurrents connus, marchés et fréquence de décision.</p></div></div></div></section></div>`;
+      }
+      function categoryPage(category, copy) {
+        const items = entriesFor(category).filter(matchesQuery);
+        return `${pageHead(...copy)}<section class="panel"><div class="toolbar"><span class="tiny muted">${items.length} observation${items.length === 1 ? "" : "s"} enregistrée${items.length === 1 ? "" : "s"}</span><input class="search" data-search placeholder="Rechercher dans cette rubrique…" value="${esc(query)}" aria-label="Rechercher"></div>${items.length ? `<div class="entry-list">${items.map(entryCard).join("")}</div>` : empty(`Pas encore de données sourcées pour cette rubrique. Ajoutez une observation et conservez son lien d'origine.`)}</section>`;
+      }
+      function competitorPage() {
+        const items = entriesFor("competitor").filter(matchesQuery);
+        return `${pageHead(...PAGE_INFO.competitors)}<div class="alert"><strong>Concurrents non préremplis</strong>Aucun acteur n'est présenté comme concurrent sans vérification de son offre. Pour une comparaison fiable, collectez une page produit comparable, son prix daté, la livraison et le canal observé. Visez au moins 5 concurrents directs et 3 indirects.</div><section class="panel" style="margin-top:13px"><div class="toolbar"><span class="tiny muted">${items.length} concurrent${items.length === 1 ? "" : "s"} documenté${items.length === 1 ? "" : "s"} / objectif : 8</span><input class="search" data-search placeholder="Filtrer les concurrents…" value="${esc(query)}" aria-label="Filtrer les concurrents"></div>${items.length ? `<div class="entry-list">${items.map(entryCard).join("")}</div><div class="table-wrap" style="margin-top:14px"><table><thead><tr><th>Acteur / observation</th><th>Positionnement</th><th>Prix relevé</th><th>Source / date</th></tr></thead><tbody>${items.map(entry => `<tr><td><b>${esc(entry.title)}</b><br>${esc(entry.place || "Marché à préciser")}</td><td>${esc(entry.summary)}</td><td>${esc(entry.price || "Non relevé")}</td><td><a href="${esc(openUrl(entry.url))}" target="_blank" rel="noopener noreferrer">${esc(entry.publisher)}</a><br>${formatDate(entry.date)}</td></tr>`).join("")}</tbody></table></div>` : empty("Le tableau comparatif se remplira à partir des concurrents ajoutés. Vérifiez les informations de chaque concurrent et notez ses forces et limites avec des preuves.")}</section>`;
+      }
+      function pricingPage() {
+        const items = entriesFor("pricing").filter(matchesQuery);
+        const rows = items.map(entry => `<tr><td>${esc(entry.title)}</td><td>${esc(entry.price || "Non renseigné")}</td><td>${esc(entry.place || "—")}</td><td>${formatDate(entry.date)}</td><td><a href="${esc(openUrl(entry.url))}" target="_blank" rel="noopener noreferrer">${esc(entry.publisher)}</a></td></tr>`).join("");
+        return `${pageHead(...PAGE_INFO.pricing)}<section class="panel"><div class="alert" style="margin-bottom:13px"><strong>Comparer à périmètre égal</strong>Notez la date, le prix affiché, la livraison, la matière, les dimensions, le caractère artisanal et le niveau de finition. Les prix saisis ne sont pas collectés automatiquement et ne constituent pas une recommandation tarifaire.</div><div class="toolbar"><span class="tiny muted">${items.length} prix observé${items.length === 1 ? "" : "s"}</span><input class="search" data-search placeholder="Rechercher…" value="${esc(query)}" aria-label="Rechercher"></div>${items.length ? `<div class="table-wrap"><table><thead><tr><th>Produit / comparable</th><th>Prix affiché</th><th>Marché / canal</th><th>Date observée</th><th>Source</th></tr></thead><tbody>${rows}</tbody></table></div>` : empty("Aucun prix concurrent ou fournisseur collecté. Ajoutez des observations datées avec le prix et la source.")}</section>`;
+      }
+      function sourcesPage() {
+        const items = state.entries.filter(matchesQuery);
+        const verifiedCount = items.filter(item => item.verified).length;
+        return `${pageHead(...PAGE_INFO.sources)}<div class="alert"><strong>Une URL enregistrée n'est pas automatiquement une source vérifiée.</strong>Ouvrez le document, vérifiez l'auteur, la date, la méthode et les données citées. Marquez une source « vérifiée » uniquement après ce contrôle ; recoupez les chiffres importants avec une source primaire.</div><section class="panel" style="margin-top:13px"><div class="panel-head"><h2>Registre des sources</h2><span class="tiny muted">${verifiedCount} vérifiée(s) sur ${items.length}</span></div><div class="toolbar"><span></span><input class="search" data-search placeholder="Rechercher dans les sources…" value="${esc(query)}" aria-label="Rechercher dans les sources"></div>${items.length ? `<div class="entry-list">${items.map(entry => `${entryCard(entry)}<div style="display:flex;justify-content:flex-end;margin:-3px 4px 9px"><button class="btn small" type="button" data-verify="${esc(entry.id)}">${entry.verified ? "Annuler la vérification" : "Marquer vérifiée après contrôle"}</button></div>`).join("")}</div>` : empty("Le registre est vide. Enregistrez d'abord des observations accompagnées de leurs liens sources.")}</section>`;
+      }
+      function legalPage() {
+        const refs = [
+          ["Sécurité générale des produits — règlement (UE) 2023/988", "Texte officiel EUR-Lex. Vérifier les obligations pertinentes selon le rôle de l'entreprise et le produit vendu.", "https://eur-lex.europa.eu/eli/reg/2023/988/oj"],
+          ["Règlement relatif aux emballages et déchets d'emballages — (UE) 2025/40", "Texte officiel EUR-Lex. Consulter le calendrier et déterminer les dispositions applicables aux emballages concernés.", "https://eur-lex.europa.eu/eli/reg/2025/40/oj"],
+          ["Droits des consommateurs — directive 2011/83/UE", "Texte officiel EUR-Lex. Référence à examiner pour les ventes à distance et les informations précontractuelles.", "https://eur-lex.europa.eu/eli/dir/2011/83/oj"]
+        ];
+        const items = entriesFor("legal").filter(matchesQuery);
+        return `${pageHead(...PAGE_INFO.legal)}<div class="alert"><strong>Références juridiques à analyser, pas un avis juridique</strong>Les textes ci-dessous sont des liens vers EUR-Lex. Leur applicabilité concrète, les modifications et les échéances doivent être vérifiées sur le texte consolidé et auprès d'un professionnel compétent.</div><div class="grid source-cards" style="margin-top:13px">${refs.map(ref => `<article class="ref-card"><strong>${esc(ref[0])}</strong><p>${esc(ref[1])}</p><a class="btn small" href="${esc(ref[2])}" target="_blank" rel="noopener noreferrer">Consulter EUR-Lex ↗</a></article>`).join("")}</div><section class="panel" style="margin-top:13px"><div class="panel-head"><h2>Observations réglementaires collectées</h2><span class="tiny muted">${items.length}</span></div>${items.length ? `<div class="entry-list">${items.map(entryCard).join("")}</div>` : empty("Aucune évolution réglementaire n'est présentée comme une actualité vérifiée. Ajoutez une observation après consultation d'une source officielle.")}</section>`;
+      }
+      function planPage() {
+        const steps = [
+          ["Cadrer les questions", "Avec la gérante : catégories prioritaires, décisions à éclairer, concurrents déjà connus, pays et canaux réellement utilisés."],
+          ["Collecter les sources", "Consulter pages officielles, pages produits, marketplaces et publications professionnelles. Enregistrer URL, date, éditeur et contexte d'observation."],
+          ["Vérifier et recouper", "Distinguer fait, estimation et interprétation ; contrôler date, auteur et périmètre. Rechercher une source primaire pour les chiffres et textes."],
+          ["Analyser les écarts", "Comparer offres et prix à caractéristiques équivalentes ; noter les limites, coûts, livraison et période des promotions."],
+          ["Synthétiser et décider", "Proposer des actions, responsables et échéances. Indiquer le niveau de confiance et les informations qui manquent."],
+          ["Archiver et actualiser", "Exporter le relevé mensuel, conserver les sources et réexaminer les sujets prioritaires au cycle suivant."]
+        ];
+        return `${pageHead(...PAGE_INFO.plan, false)}<div class="alert"><strong>Rythme proposé : une revue mensuelle</strong>À valider avec la gérante et à adapter selon les périodes commerciales et le temps disponible.</div><section class="panel" style="margin-top:13px"><div class="checklist">${steps.map((step, index) => `<div class="check"><span class="check-num">${index + 1}</span><div><b>${esc(step[0])}</b><p>${esc(step[1])}</p></div></div>`).join("")}</div></section><section class="panel" style="margin-top:13px"><div class="panel-head"><h2>Champs minimum à renseigner par observation</h2></div><div class="pill-list"><span class="pill">Date de collecte</span><span class="pill">Source / éditeur</span><span class="pill">Lien direct</span><span class="pill">Fait observé</span><span class="pill">Pertinence</span><span class="pill">Fiabilité /5</span><span class="pill">Action ou suivi</span></div></section>`;
+      }
+      function synthesisPage() {
+        const recommendations = entriesFor("recommendation").filter(matchesQuery);
+        const opportunities = entriesFor("opportunity");
+        const threats = entriesFor("threat");
+        return `${pageHead(...PAGE_INFO.synthesis)}<div class="grid dashboard-grid"><section class="panel"><div class="panel-head"><h2>Recommandations sourcées</h2><span class="tiny muted">${recommendations.length}</span></div>${recommendations.length ? `<div class="entry-list">${recommendations.map(entryCard).join("")}</div>` : empty("Aucune recommandation enregistrée. Appuyez toute action sur une observation, une source et un objectif explicites.")}</section><div class="stack"><section class="panel"><div class="panel-head"><h2>Opportunités identifiées</h2><span class="tiny muted">${opportunities.length}</span></div>${opportunities.length ? `<div class="entry-list">${opportunities.map(entryCard).join("")}</div>` : empty("Aucune opportunité documentée.")}</section><section class="panel"><div class="panel-head"><h2>Menaces à surveiller</h2><span class="tiny muted">${threats.length}</span></div>${threats.length ? `<div class="entry-list">${threats.map(entryCard).join("")}</div>` : empty("Aucune menace documentée.")}</section></div></div>`;
+      }
+      function historyPage() {
+        const months = [...new Set(state.entries.map(entry => (entry.date || "").slice(0, 7)).filter(Boolean))].sort().reverse();
+        const grouped = months.map(month => {
+          const entries = state.entries.filter(entry => entry.date?.startsWith(month));
+          const title = new Intl.DateTimeFormat("fr-FR", { month: "long", year: "numeric" }).format(new Date(`${month}-01T12:00:00`));
+          return `<section class="panel" style="margin-bottom:12px"><div class="panel-head"><h2>${esc(title)}</h2><span class="tiny muted">${entries.length} observation(s)</span></div><div class="entry-list">${entries.map(entryCard).join("")}</div></section>`;
+        }).join("");
+        return `${pageHead(...PAGE_INFO.history)}${months.length ? grouped : empty("Aucun historique pour le moment. Les observations enregistrées apparaîtront ici, regroupées par mois.")}`;
+      }
+      function matchesQuery(entry) {
+        if (!query) return true;
+        return [entry.title, entry.summary, entry.publisher, entry.place, entry.price, CATEGORIES[entry.category]].join(" ").toLocaleLowerCase("fr").includes(query.toLocaleLowerCase("fr"));
+      }
+      function render() {
+        const [title] = PAGE_INFO[currentPage];
+        $("#breadcrumb").innerHTML = `Espace de veille&nbsp; / &nbsp;${esc(title)}`;
+        document.querySelectorAll("[data-page]").forEach(button => button.setAttribute("aria-current", String(button.dataset.page === currentPage) === "true" ? "page" : "false"));
+        const pages = {
+          dashboard,
+          company: companyPage,
+          competitors: competitorPage,
+          market: () => categoryPage("market", PAGE_INFO.market),
+          pricing: pricingPage,
+          technology: () => categoryPage("technology", PAGE_INFO.technology),
+          legal: legalPage,
+          sources: sourcesPage,
+          plan: planPage,
+          synthesis: synthesisPage,
+          history: historyPage
+        };
+        view.innerHTML = pages[currentPage]();
+      }
+      function exportCsv() {
+        if (!state.entries.length) { toast("Aucune observation à exporter pour le moment."); return; }
+        const columns = ["date", "category", "title", "publisher", "url", "reliability", "verified", "price", "place", "summary"];
+        const csvValue = value => `"${String(value ?? "").replace(/"/g, '""')}"`;
+        const rows = [columns, ...state.entries.map(entry => columns.map(key => key === "category" ? CATEGORIES[entry[key]] : entry[key] ?? ""))];
+        const csv = "\uFEFF" + rows.map(row => row.map(csvValue).join(";")).join("\r\n");
+        const url = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = `veille-face-a-la-mer-${dateISO().slice(0, 7)}.csv`;
+        link.click();
+        URL.revokeObjectURL(url);
+      }
+      function openDialog(category) {
+        const dialog = $("#entry-dialog");
+        const select = $("#entry-category");
+        if (category && CATEGORIES[category]) select.value = category;
+        $("#entry-date").value = dateISO();
+        dialog.showModal();
+        $("#entry-title").focus();
+      }
+      function closeDialog() { $("#entry-dialog").close(); $("#entry-form").reset(); }
+
+      $("#today").textContent = new Intl.DateTimeFormat("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(new Date());
+      $("#nav").addEventListener("click", event => {
+        const button = event.target.closest("[data-page]");
+        if (!button) return;
+        currentPage = button.dataset.page;
+        query = "";
+        render();
+      });
+      view.addEventListener("click", event => {
+        const add = event.target.closest("[data-add]");
+        if (add) {
+          const suggested = { competitors: "competitor", market: "market", pricing: "pricing", technology: "technology", legal: "legal" }[currentPage];
+          openDialog(suggested);
+          return;
+        }
+        if (event.target.closest("[data-export]")) { exportCsv(); return; }
+        const pageLink = event.target.closest("[data-page-link]");
+        if (pageLink) { currentPage = pageLink.dataset.pageLink; query = ""; render(); return; }
+        const verify = event.target.closest("[data-verify]");
+        if (verify) {
+          const entry = state.entries.find(item => item.id === verify.dataset.verify);
+          if (entry) {
+            entry.verified = !entry.verified;
+            entry.verifiedAt = entry.verified ? dateISO() : null;
+            saveState();
+            render();
+            toast(entry.verified ? "Source marquée vérifiée après votre contrôle." : "Vérification retirée.");
+          }
+        }
+      });
+      view.addEventListener("input", event => {
+        if (!event.target.matches("[data-search]")) return;
+        const start = event.target.selectionStart;
+        query = event.target.value;
+        const current = event.target;
+        render();
+        const replacement = view.querySelector("[data-search]");
+        if (replacement) { replacement.focus(); replacement.setSelectionRange(start, start); }
+      });
+      $("#close-dialog").addEventListener("click", closeDialog);
+      $("#cancel-dialog").addEventListener("click", closeDialog);
+      $("#entry-dialog").addEventListener("click", event => { if (event.target === $("#entry-dialog")) closeDialog(); });
+      $("#entry-form").addEventListener("submit", event => {
+        event.preventDefault();
+        if (!event.currentTarget.reportValidity()) return;
+        const form = new FormData(event.currentTarget);
+        const entry = {
+          id: globalThis.crypto?.randomUUID?.() || `${Date.now()}-${Math.random().toString(16).slice(2)}`,
+          title: String(form.get("title")).trim(),
+          category: String(form.get("category")),
+          date: String(form.get("date")),
+          url: String(form.get("url")).trim(),
+          publisher: String(form.get("publisher")).trim(),
+          reliability: Number(form.get("reliability")),
+          summary: String(form.get("summary")).trim(),
+          price: String(form.get("price")).trim(),
+          place: String(form.get("place")).trim(),
+          verified: false
+        };
+        if (!CATEGORIES[entry.category] || !["https:", "http:"].includes(new URL(entry.url).protocol)) {
+          toast("Vérifiez la rubrique et le lien de la source.");
+          return;
+        }
+        state.entries.unshift(entry);
+        saveState();
+        currentPage = entry.category === "competitor" ? "competitors" : entry.category === "recommendation" || entry.category === "opportunity" || entry.category === "threat" ? "synthesis" : ({ market: "market", pricing: "pricing", technology: "technology", legal: "legal" }[entry.category] || "dashboard");
+        query = "";
+        closeDialog();
+        render();
+        toast("Observation enregistrée sur cet appareil.");
+      });
+      render();
+    })();
   </script>
 </body>
 </html>
